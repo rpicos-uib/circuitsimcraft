@@ -90,9 +90,9 @@ public class ComponentValueScreen extends Screen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor extractor, int mouseX, int mouseY, float partialTick) {
+	public void extractRenderState(GuiGraphicsExtractor extractor) {
 		extractor.fill(0, 0, width, height, 0xC0101014);
-		super.extractRenderState(extractor, mouseX, mouseY, partialTick);
+		super.extractRenderState(extractor);
 
 		extractor.text(font, title, width / 2 - font.width(title) / 2,
 				(height / 2 - (fields.size() * ROW_SPACING) / 2) - 16, 0xFFFFFFFF, true);

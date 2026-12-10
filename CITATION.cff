@@ -17,8 +17,8 @@ authors:
   - family-names: "Picos"
     given-names: "Gerard"
     affiliation: "Universitat de les Illes Balears"
-version: 1.26.3.4
-date-released: 2026-11-22
+version: 1.26.4
+date-released: 2026-12-10
 url: "https://github.com/rpicos-uib/circuitsimcraft"
 repository-code: "https://github.com/rpicos-uib/circuitsimcraft"
 license: CC-BY-4.0

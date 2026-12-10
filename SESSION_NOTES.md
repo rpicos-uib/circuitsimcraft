@@ -2672,3 +2672,12 @@ behaving as impedances, a non-overlapping recipe, then GitHub + Modrinth + Curse
   node per transformer, both solvers). Numeric check (5 V DC step, 1:2, 1 kohm): Vout 9.84 V at
   0.05 s, 3.7 V at 2 s, 0.07 V at 10 s, ~0 at 20 s; supply then draws 5 A (V/R_w). 1 Hz and 0.5 Hz
   sines: 9.90 / 9.84 V peak of the ideal 10 V; AC sweep corner ~0.08 Hz.
+- **Released as v1.26.3.4** (user chose a second release the same day): GitHub `58af465`/Release
+  `v1.26.3.4` (sha256 `3ec3dec5...`), Modrinth `1MlrhGxX`, CurseForge `9759855`. Then, per the
+  user ("remove the 1.26.3.3"): GitHub release + tag `v1.26.3.3` deleted (`gh release delete
+  --cleanup-tag`), Modrinth version `H1fIXWUN` deleted (API DELETE, 204), CurseForge file
+  `9759579` **archived** via the authors dashboard (Files tab, row's "Archive file" button) -
+  approved CurseForge files can't be deleted outright; the dashboard says archived files can be
+  deleted or restored later. In-game check of the DC decay was attempted but the dev client
+  stopped taking xdotool keyboard input mid-test, so it rests on the numeric tests plus the
+  earlier in-game check of the (unchanged) wiring/faces.

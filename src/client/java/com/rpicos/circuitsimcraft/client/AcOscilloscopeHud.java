@@ -3,7 +3,6 @@ package com.rpicos.circuitsimcraft.client;
 import com.rpicos.circuitsimcraft.item.AcProbeItem;
 import com.rpicos.circuitsimcraft.network.AcBodePayload;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElement;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -32,7 +31,7 @@ public class AcOscilloscopeHud implements HudElement {
 	private static final int PHASE_COLOR = 0xFFE0A060;
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor extractor, DeltaTracker deltaTracker) {
+	public void extractRenderState(GuiGraphicsExtractor extractor) {
 		Minecraft client = Minecraft.getInstance();
 		LocalPlayer player = client.player;
 		if (player == null || !isHoldingAcProbe(player)) {

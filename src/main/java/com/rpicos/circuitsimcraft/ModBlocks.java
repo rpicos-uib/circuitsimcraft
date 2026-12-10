@@ -40,7 +40,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.function.Function;
@@ -97,11 +97,11 @@ public final class ModBlocks {
 	public static final Block SWITCHBOARD = register("switchboard", Block::new, breadboardProperties());
 
 	private static BlockBehaviour.Properties componentProperties() {
-		return BlockBehaviour.Properties.of().strength(1.0F).sound(SoundType.METAL);
+		return BlockBehaviour.Properties.of().strength(1.0F).sound(BlockSoundSets.METAL);
 	}
 
 	private static BlockBehaviour.Properties breadboardProperties() {
-		return BlockBehaviour.Properties.of().strength(2.5F).sound(SoundType.WOOD);
+		return BlockBehaviour.Properties.of().strength(2.5F).sound(BlockSoundSets.WOOD);
 	}
 
 	private static <T extends Block> T register(String path, Function<BlockBehaviour.Properties, T> factory, BlockBehaviour.Properties properties) {

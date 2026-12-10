@@ -3,7 +3,6 @@ package com.rpicos.circuitsimcraft.client;
 import com.rpicos.circuitsimcraft.item.XyProbeItem;
 import com.rpicos.circuitsimcraft.network.XyProbeDataPayload;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElement;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -41,7 +40,7 @@ public class XyOscilloscopeHud implements HudElement {
 	private static final int TRACE_COLOR = 0xFFE080E0;
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor extractor, DeltaTracker deltaTracker) {
+	public void extractRenderState(GuiGraphicsExtractor extractor) {
 		Minecraft client = Minecraft.getInstance();
 		LocalPlayer player = client.player;
 		if (player == null || !isHoldingXyProbe(player)) {
