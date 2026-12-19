@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "CircuitSimCraft: a Fabric mod for teaching analog electronics in Minecraft"
+doi: https://doi.org/10.5281/zenodo.25412571
 authors:
   - family-names: "Picos"
     given-names: "Rodrigo"
