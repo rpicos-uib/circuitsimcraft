@@ -149,7 +149,7 @@ another source's already-solved current) while building its own stamp is necessa
 *previous* tick's converged value — the same "linearize about last tick" philosophy the Diode
 already used. This is what lets all four controlled sources, the BJTs, and the MOSFETs work
 without any change to `Circuit`'s core solve loop (aside from one new stamping helper,
-`stampTransconductance` — see [`MOD_ARCHITECTURE.md`](MOD_ARCHITECTURE.md) for the full writeup).
+`stampTransconductance`).
 
 | Block/Item | What it is |
 |---|---|
@@ -331,8 +331,7 @@ walk in and take the job:
 <img src="docs/screenshots/electrician_workshop_interior.png" width="500">
 
 The function's source (`data/circuitsimcraft/function/electrician_shop.mcfunction`) is plain
-`/fill`/`/setblock` commands if you want to reskin it - see
-[`MOD_ARCHITECTURE.md`](MOD_ARCHITECTURE.md) for how it was built and verified.
+`/fill`/`/setblock` commands if you want to reskin it.
 
 ## The Electronics Engineer villager
 
@@ -511,9 +510,6 @@ If your component has 3+ terminals, extend `NetworkBlockEntity` directly instead
 family for precedent) and add your own dispatch branch in `CircuitNetworkManager.rebuild()`. If it
 should always sit on a Ground block with a fixed orientation (like the R2V/V2R converters and the
 four controlled sources), extend `GroundedComponentBlock` rather than `ComponentBlock` directly.
-See [`COMPONENT_ADD.md`](COMPONENT_ADD.md) and [`MOD_ARCHITECTURE.md`](MOD_ARCHITECTURE.md) for
-the full walkthrough, including the second-villager-profession pattern if your component should be
-sold by a new profession rather than an existing one.
 
 ### Known limitations
 
@@ -575,7 +571,7 @@ To add a language, you only need one file:
    partial translation still works.
 
 Thanks to our translators: the **Russian** translation was contributed by CurseForge user
-**user_whgfaemh28tr34xm**.
+**Inguser**.
 
 ## Citation
 
